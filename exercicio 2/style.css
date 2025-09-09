@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+   background-color: #f0f2f5;
+}
+
+.container{
+    width: 100%;
+    max-width: 1200%;
+    margin: 0 auto;
+}
+
+.navbar {
+  background-color: #fff;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar .container {
+ display: flex;
+  justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+list-style: none;
+display: flex;
+gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.btn-signup {
+ padding: 10px 20px;
+background-color: #3366ff;
+  color: #fff;
+ border-radius: 8px;
+text-decoration: none;
+ font-weight: bold;
+}
+
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 5%;
+  background-color: #fff;
+}
+
+.content {
+  flex: 1;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.content p {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+button {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.blue-side {
+  width: 40%;
+  background-color: #007BFF;
+}
+
+footer {
+  width: 100%;
+  background-color: #007BFF;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Estilo da Seção Features com ícones */
+.container-feature {
+  padding: 60px 20px;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.container-feature h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.feature {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.feature i {
+  font-size: 40px;
+  color: #007BFF;
+  margin-bottom: 15px;
+}
+
+.feature h3 {
+  margin-bottom: 10px;
+  color: #007BFF;
+}
+
+.feature p {
+  font-size: 0.95em;
+  color: #555;
+}
+
+.container-feature {
+  margin-bottom: 40px; /* Espaço entre a seção e o footer */
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  #home {
+    flex-direction: column;
+    padding: 60px 10px;
+  }
+
+  .blue-side {
+    width: 100%;
+    height: 150px;
+  }
+
+  .content {
+    padding: 30px;
+  }
+
+  .draggable {
+    width: 250px;
+    height: 180px;
+    font-size: 18px;
+  }
+
+  .features {
+    flex-direction: column; /* Ícones empilhados no celular */
+  }
+
+  .feature {
+    margin-bottom: 20px;
+  }
+}
